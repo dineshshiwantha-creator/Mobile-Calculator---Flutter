@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "693920316689",
+    "project_id": "calapp01",
+    "storage_bucket": "calapp01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:693920316689:android:72faae4aa56b653f2e60b0",
+        "android_client_info": {
+          "package_name": "com.example.calculator_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4JZXwzvjg8Ys-XcDepu0OrQpqsP2rEoQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
